@@ -1,41 +1,75 @@
 # Sudoku Solver
 
-A responsive 9×9 Sudoku solver with input validation and a backtracking algorithm.
+A responsive and interactive Sudoku Solver website that solves 9×9 Sudoku puzzles using the **Backtracking Algorithm**. Users can enter numbers, validate their puzzle, and find the solution instantly.
 
-## Features
-- Editable 9×9 Sudoku grid
-- Solve using recursion and backtracking
-- Check duplicate entries in rows, columns, and 3×3 boxes
-- Load an example puzzle
-- Clear the grid
-- Responsive layout for desktop and mobile
+## 🚀 Features
 
-## Run the website
-1. Extract the project folder.
-2. Open `index.html` in a browser, or open the folder in VS Code.
-3. For VS Code, optionally use the Live Server extension and choose **Open with Live Server**.
+- Interactive 9×9 Sudoku grid.
+- Solve Sudoku puzzles automatically.
+- Backtracking algorithm implementation.
+- Input validation for duplicate numbers.
+- Checks rows, columns, and 3×3 boxes.
+- Load an example Sudoku puzzle.
+- Clear the entire grid.
+- Responsive design for desktop and mobile devices.
 
-No npm packages or build step are required.
+## 🛠️ Technologies Used
 
-## Project structure
+- **HTML5** – Website structure.
+- **CSS3** – Styling and responsive design.
+- **JavaScript** – Sudoku logic and user interaction.
+- **C++** – Standalone implementation of the backtracking algorithm.
+
+## 📂 Project Structure
+
 ```text
 Sudoku-Solver/
+│
 ├── index.html
-├── css/style.css
-├── js/script.js
-├── js/sudoku.js
-├── js/validation.js
-├── cpp/sudoku_solver.cpp
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── script.js
+│   ├── sudoku.js
+│   └── validation.js
+│
+├── cpp/
+│   └── sudoku_solver.cpp
+│
 └── README.md
 ```
 
-## About the C++ file
-`cpp/sudoku_solver.cpp` contains the standalone C++ backtracking implementation.
-The website currently runs the equivalent JavaScript algorithm directly in the browser. To execute C++ inside the browser, compile it to WebAssembly (for example, with Emscripten) and connect the generated module to the JavaScript UI.
+## 🧠 Algorithm: Backtracking
 
-## Algorithm
-1. Find an empty cell (represented by 0).
-2. Try digits 1 through 9.
-3. Check row, column, and 3×3 box constraints.
-4. Place a valid digit and recursively solve the rest.
-5. If no digit works, reset the cell and backtrack.
+The Sudoku solver uses recursion and backtracking to find a valid solution.
+
+### How it works
+
+1. Find an empty cell in the Sudoku grid.
+2. Try numbers from 1 to 9.
+3. Check whether the number is valid in its row, column, and 3×3 box.
+4. Place the valid number in the empty cell.
+5. Recursively solve the remaining cells.
+6. If no solution is possible, backtrack and try another number.
+7. Continue until the puzzle is solved.
+
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** O(9^E), where E is the number of empty cells (worst-case upper bound).
+- **Space Complexity:** O(E) for the recursion stack.
+
+## 🎯 Learning Outcomes
+
+- Understanding recursion and backtracking.
+- Working with two-dimensional arrays.
+- Implementing input validation.
+- Developing interactive web applications.
+- Understanding algorithmic problem-solving.
+
+## 👨‍💻 Author
+GitHub: https://github.com/swamikhedkar
+
+⭐ If you find this project useful, consider giving it a star!

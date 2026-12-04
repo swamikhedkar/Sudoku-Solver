@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean Sudoku solver with validation and backtracking.">
+  <title>Sudoku Solver</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="eyebrow">LOGIC PUZZLE</div>
+      <h1>Sudoku <span>Solver</span></h1>
+      <p>Fill the grid, check your puzzle, and solve it instantly.</p>
+    </header>
+
+    <section class="workspace" aria-label="Sudoku solver">
+      <div class="board-wrap">
+        <div id="board" class="board" role="grid" aria-label="Sudoku grid"></div>
+      </div>
+
+      <div class="controls">
+        <div class="status-row">
+          <span class="section-label">YOUR PUZZLE</span>
+          <span id="status" class="status" aria-live="polite">Enter digits from 1 to 9</span>
+        </div>
+
+        <div class="button-grid">
+          <button id="solveBtn" class="btn btn-primary">Solve puzzle</button>
+          <button id="checkBtn" class="btn btn-secondary">Check entries</button>
+          <button id="exampleBtn" class="btn btn-secondary">Load example</button>
+          <button id="clearBtn" class="btn btn-quiet">Clear grid</button>
+        </div>
+        <div class="hint">
+          <strong>How it works</strong>
+          <p>The solver uses recursion and backtracking. It tries a valid digit, continues to the next empty cell, and reverses a choice if it reaches a dead end.</p>
+        </div>
+      </div>
+    </section>
+    <footer>Sudoku Solver · Built with HTML, CSS and JavaScript</footer>
+  </main>
+  <script src="js/sudoku.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

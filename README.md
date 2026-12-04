@@ -2,6 +2,12 @@
 
 A responsive and interactive Sudoku Solver website that solves 9×9 Sudoku puzzles using the **Backtracking Algorithm**. Users can enter numbers, validate their puzzle, and find the solution instantly.
 
+## 📸 Project Screenshots
+
+### Sudoku Solver Interface
+
+![Sudoku Solver Interface](screenshots/sudoku-solver.png)
+
 ## 🚀 Features
 
 - Interactive 9×9 Sudoku grid.
@@ -73,3 +79,4 @@ The Sudoku solver uses recursion and backtracking to find a valid solution.
 GitHub: https://github.com/swamikhedkar
 
 ⭐ If you find this project useful, consider giving it a star!
+
